@@ -64,8 +64,15 @@ const Index = () => {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-orange-50 to-green-50">
-      <Header />
+    <div className="min-h-screen bg-gradient-to-br from-blue-50 via-purple-50 to-pink-50 relative overflow-hidden">
+      {/* Background decorative elements */}
+      <div className="absolute inset-0 overflow-hidden">
+        <div className="absolute -top-40 -right-40 w-80 h-80 rounded-full bg-gradient-to-br from-orange-200/30 to-pink-200/30 blur-3xl"></div>
+        <div className="absolute -bottom-40 -left-40 w-80 h-80 rounded-full bg-gradient-to-br from-blue-200/30 to-purple-200/30 blur-3xl"></div>
+        <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-96 h-96 rounded-full bg-gradient-to-br from-green-200/20 to-yellow-200/20 blur-3xl"></div>
+      </div>
+      <div className="relative z-10">
+        <Header />
       
       <main className="container mx-auto px-4 py-8">
         {!uploadedImage ? (
@@ -97,6 +104,7 @@ const Index = () => {
           </div>
         )}
       </main>
+      </div>
     </div>
   );
 };
